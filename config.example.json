@@ -1,0 +1,447 @@
+{
+  "watchlist": {
+    "NVDA": [
+      "Nvidia",
+      "NVDA",
+      "Jensen Huang"
+    ],
+    "AAPL": [
+      "Apple",
+      "AAPL"
+    ]
+  },
+  "etf_map": {
+    "NVDL": {
+      "underlying": "NVDA",
+      "leverage": 2
+    },
+    "TSLL": {
+      "underlying": "TSLA",
+      "leverage": 2
+    }
+  },
+  "sectors": {
+    "AI硬件": {
+      "etf": "SMH",
+      "companies": {
+        "NVDA": [
+          "Nvidia"
+        ],
+        "AMD": [
+          "AMD",
+          "Advanced Micro Devices"
+        ],
+        "AVGO": [
+          "Broadcom"
+        ],
+        "TSM": [
+          "TSMC",
+          "Taiwan Semiconductor"
+        ],
+        "MU": [
+          "Micron"
+        ],
+        "SNDK": [
+          "SanDisk"
+        ],
+        "WDC": [
+          "Western Digital"
+        ],
+        "STX": [
+          "Seagate"
+        ],
+        "ARM": [
+          "Arm Holdings"
+        ],
+        "MRVL": [
+          "Marvell"
+        ],
+        "INTC": [
+          "Intel"
+        ],
+        "QCOM": [
+          "Qualcomm"
+        ],
+        "ASML": [
+          "ASML"
+        ],
+        "AMAT": [
+          "Applied Materials"
+        ],
+        "LRCX": [
+          "Lam Research"
+        ],
+        "KLAC": [
+          "KLA Corp"
+        ],
+        "SMCI": [
+          "Super Micro",
+          "Supermicro"
+        ],
+        "DELL": [
+          "Dell"
+        ],
+        "ANET": [
+          "Arista"
+        ],
+        "VRT": [
+          "Vertiv"
+        ],
+        "CRDO": [
+          "Credo Technology"
+        ],
+        "ALAB": [
+          "Astera Labs"
+        ],
+        "COHR": [
+          "Coherent Corp"
+        ],
+        "LITE": [
+          "Lumentum"
+        ]
+      }
+    },
+    "AI软件与云": {
+      "etf": "IGV",
+      "companies": {
+        "MSFT": [
+          "Microsoft"
+        ],
+        "GOOGL": [
+          "Alphabet",
+          "Google"
+        ],
+        "META": [
+          "Meta Platforms"
+        ],
+        "AMZN": [
+          "Amazon"
+        ],
+        "ORCL": [
+          "Oracle"
+        ],
+        "PLTR": [
+          "Palantir"
+        ],
+        "CRM": [
+          "Salesforce"
+        ],
+        "NOW": [
+          "ServiceNow"
+        ],
+        "SNOW": [
+          "Snowflake"
+        ],
+        "ADBE": [
+          "Adobe"
+        ],
+        "CRWV": [
+          "CoreWeave"
+        ],
+        "NBIS": [
+          "Nebius"
+        ]
+      }
+    },
+    "生物科技": {
+      "etf": "XBI",
+      "keywords": [
+        "FDA approval",
+        "FDA approves",
+        "Phase 3",
+        "clinical trial",
+        "biotech"
+      ],
+      "companies": {
+        "VRTX": [
+          "Vertex Pharmaceuticals"
+        ],
+        "REGN": [
+          "Regeneron"
+        ],
+        "AMGN": [
+          "Amgen"
+        ],
+        "GILD": [
+          "Gilead"
+        ],
+        "BIIB": [
+          "Biogen"
+        ],
+        "MRNA": [
+          "Moderna"
+        ],
+        "ALNY": [
+          "Alnylam"
+        ],
+        "CRSP": [
+          "CRISPR Therapeutics"
+        ],
+        "BEAM": [
+          "Beam Therapeutics"
+        ],
+        "NTLA": [
+          "Intellia"
+        ],
+        "ARGX": [
+          "argenx"
+        ],
+        "INSM": [
+          "Insmed"
+        ],
+        "SRPT": [
+          "Sarepta"
+        ],
+        "VKTX": [
+          "Viking Therapeutics"
+        ]
+      }
+    },
+    "医药医疗": {
+      "etf": "XLV",
+      "companies": {
+        "LLY": [
+          "Eli Lilly"
+        ],
+        "NVO": [
+          "Novo Nordisk"
+        ],
+        "UNH": [
+          "UnitedHealth"
+        ],
+        "JNJ": [
+          "Johnson & Johnson"
+        ],
+        "PFE": [
+          "Pfizer"
+        ],
+        "MRK": [
+          "Merck"
+        ],
+        "ABBV": [
+          "AbbVie"
+        ],
+        "AZN": [
+          "AstraZeneca"
+        ],
+        "BMY": [
+          "Bristol Myers"
+        ],
+        "ABT": [
+          "Abbott"
+        ],
+        "ISRG": [
+          "Intuitive Surgical"
+        ],
+        "TMO": [
+          "Thermo Fisher"
+        ],
+        "HIMS": [
+          "Hims & Hers"
+        ],
+        "CVS": [
+          "CVS Health"
+        ]
+      }
+    },
+    "加密货币": {
+      "etf": "BTC-USD",
+      "keywords": [
+        "crypto",
+        "cryptocurrency",
+        "stablecoin",
+        "stablecoins"
+      ],
+      "companies": {
+        "BTC-USD": [
+          "Bitcoin"
+        ],
+        "ETH-USD": [
+          "Ethereum",
+          "Ether"
+        ],
+        "SOL-USD": [
+          "Solana"
+        ],
+        "COIN": [
+          "Coinbase"
+        ],
+        "MSTR": [
+          "MicroStrategy",
+          "Saylor",
+          "MSTR"
+        ],
+        "CRCL": [
+          "Circle Internet",
+          "CRCL"
+        ],
+        "HOOD": [
+          "Robinhood"
+        ],
+        "GLXY": [
+          "Galaxy Digital"
+        ],
+        "BMNR": [
+          "BitMine",
+          "BMNR"
+        ],
+        "MARA": [
+          "MARA Holdings",
+          "Marathon Digital"
+        ],
+        "RIOT": [
+          "Riot Platforms"
+        ],
+        "CLSK": [
+          "CleanSpark"
+        ],
+        "HUT": [
+          "Hut 8"
+        ],
+        "BLSH": [
+          "BLSH"
+        ],
+        "IBIT": [
+          "iShares Bitcoin Trust",
+          "IBIT"
+        ]
+      }
+    },
+    "航空航天": {
+      "etf": "UFO",
+      "companies": {
+        "SPCX": [
+          "SpaceX",
+          "Starship",
+          "Starlink"
+        ],
+        "RKLB": [
+          "Rocket Lab"
+        ],
+        "ASTS": [
+          "AST SpaceMobile"
+        ],
+        "FLY": [
+          "Firefly Aerospace"
+        ],
+        "LUNR": [
+          "Intuitive Machines"
+        ],
+        "PL": [
+          "Planet Labs"
+        ],
+        "RDW": [
+          "Redwire"
+        ],
+        "IRDM": [
+          "Iridium"
+        ],
+        "KTOS": [
+          "Kratos"
+        ],
+        "LMT": [
+          "Lockheed Martin"
+        ],
+        "NOC": [
+          "Northrop Grumman"
+        ],
+        "LHX": [
+          "L3Harris"
+        ],
+        "BA": [
+          "Boeing"
+        ],
+        "RTX": [
+          "Raytheon"
+        ],
+        "GE": [
+          "GE Aerospace"
+        ]
+      }
+    },
+    "其他大型科技": {
+      "etf": "QQQ",
+      "companies": {
+        "AAPL": [
+          "Apple"
+        ],
+        "TSLA": [
+          "Tesla"
+        ],
+        "NFLX": [
+          "Netflix"
+        ]
+      }
+    }
+  },
+  "macro_keywords": [
+    "Federal Reserve",
+    "Powell",
+    "FOMC",
+    "rate cut",
+    "rate hike",
+    "CPI",
+    "inflation",
+    "nonfarm",
+    "payrolls",
+    "jobs report",
+    "PCE",
+    "tariff",
+    "export control",
+    "chip ban",
+    "Treasury yield",
+    "recession"
+  ],
+  "my_context": "我做美股日内交易。请重点关注对股票短线（几分钟到几小时）股价有影响的消息。",
+  "min_impact_holdings": 2,
+  "min_impact_to_push": 3,
+  "min_impact_market": 4,
+  "benchmark": "SPY",
+  "reaction_check_minutes": [
+    5,
+    15
+  ],
+  "digest_time_et": "16:30",
+  "holdings_reminder_et": "09:00",
+  "poll_seconds": 60,
+  "broad_poll_seconds": 180,
+  "max_age_minutes": 30,
+  "llm": {
+    "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+    "api_key": "在这里填你的 API key",
+    "model": "gemini-flash-latest",
+    "min_interval_seconds": 5,
+    "fallback_models": [
+      "gemini-flash-lite-latest",
+      "gemini-2.5-flash",
+      "gemini-2.5-flash-lite"
+    ]
+  },
+  "push": {
+    "method": "bark",
+    "bark_url": "在这里粘贴 Bark 里的地址",
+    "ntfy_topic": "",
+    "pushplus_token": "在这里填你的 PushPlus token",
+    "wecom_webhook": "",
+    "mac_notification": true
+  },
+  "sec_user_agent": "NewsMonitor your_email@example.com",
+  "data_expectations": "CPI 市场预期（发布前填好）：CPI 环比 ?%，同比 ?%；核心CPI 环比 ?%，同比 ?%",
+  "extra_feeds": [
+    {
+      "name": "美国劳工统计局 CPI",
+      "url": "https://www.bls.gov/feed/cpi.rss",
+      "always_relevant": true
+    },
+    {
+      "name": "美联储公告",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "always_relevant": true
+    },
+    {
+      "name": "宏观新闻",
+      "url": "https://news.google.com/rss/search?q=(Federal+Reserve+OR+Powell+OR+CPI+OR+payrolls+OR+tariff)+when:1h&hl=en-US&gl=US&ceid=US:en"
+    }
+  ],
+  "min_impact_sector": 3
+}
